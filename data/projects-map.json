@@ -1,0 +1,393 @@
+{
+  "_comentario": "Mapeamento processo → pasta de projeto. Preencher 'pasta' com o nome do projeto (ex: ai.mantis). O scanner busca automaticamente em todas as pastas de fase.",
+  "_pastas_disponiveis": [
+    "GestaoIA",
+    "FBL5N_spool",
+    "Custod1000",
+    "FarolSuprimentos",
+    "LPBemEstar",
+    "ai.mantis"
+  ],
+  "processos": [
+    {
+      "id": 1,
+      "nome": "Extração de cupons fiscais",
+      "area": "Contas a receber",
+      "gestor": "Jansen Thomaz Arouche",
+      "nota": 5.0,
+      "quando": "",
+      "termino": "",
+      "pasta": ""
+    },
+    {
+      "id": 2,
+      "nome": "Processo de Automatização do Rateio e Lançamento de Notas Fiscais Brinks",
+      "area": "Contas a receber",
+      "gestor": "Jansen Thomaz Arouche",
+      "nota": 4.3,
+      "quando": "18/fev/26",
+      "termino": "04/mar/26",
+      "pasta": ""
+    },
+    {
+      "id": 3,
+      "nome": "MEG - Robo ME",
+      "area": "Suprimentos",
+      "gestor": "Flávio Faria",
+      "nota": 4.1,
+      "quando": "04/mar/26",
+      "termino": "18/mar/26",
+      "pasta": ""
+    },
+    {
+      "id": 4,
+      "nome": "Fila de chamados",
+      "area": "Manutenção",
+      "gestor": "Felipe Bastos Pereira",
+      "nota": 4.1,
+      "quando": "04/fev/26",
+      "termino": "18/fev/26",
+      "pasta": ""
+    },
+    {
+      "id": 5,
+      "nome": "Fechamento de Caixa",
+      "area": "Tesouraria",
+      "gestor": "Flavia Abreu",
+      "nota": 4.0,
+      "quando": "",
+      "termino": "",
+      "pasta": ""
+    },
+    {
+      "id": 6,
+      "nome": "Processo de controle de férias em dobro (1,4)",
+      "area": "ADP",
+      "gestor": "Silmara Souza",
+      "nota": 4.0,
+      "quando": "18/mar/26",
+      "termino": "01/abr/26",
+      "pasta": ""
+    },
+    {
+      "id": 7,
+      "nome": "Chamados duplicados",
+      "area": "Manutenção",
+      "gestor": "Felipe Bastos Pereira",
+      "nota": 3.9,
+      "quando": "27/mai/26",
+      "termino": "10/jun/26",
+      "pasta": ""
+    },
+    {
+      "id": 8,
+      "nome": "Descontos de Benefícios (1,3 e 4)",
+      "area": "ADP",
+      "gestor": "Carolina Bastos",
+      "nota": 3.9,
+      "quando": "01/abr/26",
+      "termino": "15/abr/26",
+      "pasta": ""
+    },
+    {
+      "id": 9,
+      "nome": "Processo de envio de subsídios (1,2,3,4)",
+      "area": "ADP",
+      "gestor": "Marise Menezes",
+      "nota": 3.9,
+      "quando": "29/abr/26",
+      "termino": "13/mai/26",
+      "pasta": ""
+    },
+    {
+      "id": 10,
+      "nome": "API Chatbot ME",
+      "area": "Suprimentos",
+      "gestor": "Flávio Faria",
+      "nota": 3.9,
+      "quando": "13/mai/26",
+      "termino": "27/mai/26",
+      "pasta": ""
+    },
+    {
+      "id": 11,
+      "nome": "Processo de conferência de folha (1, 2, 3 e 4)",
+      "area": "ADP",
+      "gestor": "Silmara Souza",
+      "nota": 3.9,
+      "quando": "15/abr/26",
+      "termino": "29/abr/26",
+      "pasta": ""
+    },
+    {
+      "id": 12,
+      "nome": "Glosa",
+      "area": "Contas a receber",
+      "gestor": "Jansen Thomaz Arouche",
+      "nota": 3.8,
+      "quando": "10/jun/26",
+      "termino": "24/jun/26",
+      "pasta": ""
+    },
+    {
+      "id": 13,
+      "nome": "Controle de Afastamentos (1, 2 e 3)",
+      "area": "ADP",
+      "gestor": "Andréia Gomes",
+      "nota": 3.7,
+      "quando": "22/jul/26",
+      "termino": "05/ago/26",
+      "pasta": ""
+    },
+    {
+      "id": 14,
+      "nome": "Validação de compra VT, VA e VR.",
+      "area": "ADP",
+      "gestor": "Carolina Bastos",
+      "nota": 3.7,
+      "quando": "24/jun/26",
+      "termino": "08/jul/26",
+      "pasta": ""
+    },
+    {
+      "id": 15,
+      "nome": "Processo de aprovação de atestado (1, 2 e 4)",
+      "area": "ADP",
+      "gestor": "Andréia Gomes",
+      "nota": 3.7,
+      "quando": "08/jul/26",
+      "termino": "22/jul/26",
+      "pasta": ""
+    },
+    {
+      "id": 16,
+      "nome": "Alerta de chamados",
+      "area": "Manutenção",
+      "gestor": "Felipe Bastos Pereira",
+      "nota": 3.7,
+      "quando": "05/ago/26",
+      "termino": "19/ago/26",
+      "pasta": ""
+    },
+    {
+      "id": 17,
+      "nome": "Pagamentos Benefícios de Admissão (2 e 4)",
+      "area": "ADP",
+      "gestor": "Carolina Bastos",
+      "nota": 3.6,
+      "quando": "19/ago/26",
+      "termino": "02/set/26",
+      "pasta": ""
+    },
+    {
+      "id": 18,
+      "nome": "Controle de estoque do almoxarifado",
+      "area": "Facilities",
+      "gestor": "Michael Lopes",
+      "nota": 3.6,
+      "quando": "16/set/26",
+      "termino": "30/set/26",
+      "pasta": ""
+    },
+    {
+      "id": 19,
+      "nome": "Farol Suprimentos",
+      "area": "Suprimentos",
+      "gestor": "Flávio Faria",
+      "nota": 3.6,
+      "quando": "02/set/26",
+      "termino": "16/set/26",
+      "pasta": "FarolSuprimentos"
+    },
+    {
+      "id": 20,
+      "nome": "AGENTE DE IA - PADRÃO DESCRITIVO DE PRODUTOS",
+      "area": "Cadastro",
+      "gestor": "Bomfim Camilo",
+      "nota": 3.6,
+      "quando": "30/set/26",
+      "termino": "14/out/26",
+      "pasta": ""
+    },
+    {
+      "id": 21,
+      "nome": "Processo de abandono de emprego (1, 2, 3 e 4)",
+      "area": "ADP",
+      "gestor": "Silmara Souza",
+      "nota": 3.5,
+      "quando": "14/out/26",
+      "termino": "28/out/26",
+      "pasta": ""
+    },
+    {
+      "id": 22,
+      "nome": "Processo Lançamento dos pagamentos de PJ da CIA (1,2,3 e 4)",
+      "area": "ADP",
+      "gestor": "Marise Menezes",
+      "nota": 3.3,
+      "quando": "28/out/26",
+      "termino": "11/nov/26",
+      "pasta": ""
+    },
+    {
+      "id": 23,
+      "nome": "API - CADASTRO DE CLIENTES PJ",
+      "area": "Cadastro",
+      "gestor": "Bomfim Camilo",
+      "nota": 3.2,
+      "quando": "11/nov/26",
+      "termino": "25/nov/26",
+      "pasta": ""
+    },
+    {
+      "id": 24,
+      "nome": "Relatórios Operacionais",
+      "area": "Manutenção",
+      "gestor": "Felipe Bastos Pereira",
+      "nota": 3.2,
+      "quando": "25/nov/26",
+      "termino": "09/dez/26",
+      "pasta": ""
+    },
+    {
+      "id": 25,
+      "nome": "Conferência Final Zero",
+      "area": "Tesouraria",
+      "gestor": "Flavia Abreu",
+      "nota": 3.1,
+      "quando": "09/dez/26",
+      "termino": "23/dez/26",
+      "pasta": ""
+    },
+    {
+      "id": 26,
+      "nome": "Conciliação Bancária, interface financeira (1,2,3 e 4)",
+      "area": "ADP",
+      "gestor": "Marise Menezes",
+      "nota": 3.0,
+      "quando": "23/dez/26",
+      "termino": "06/jan/27",
+      "pasta": ""
+    },
+    {
+      "id": 27,
+      "nome": "Consolidação de planilha financeira",
+      "area": "Manutenção",
+      "gestor": "Felipe Bastos Pereira",
+      "nota": 3.0,
+      "quando": "20/jan/27",
+      "termino": "03/fev/27",
+      "pasta": ""
+    },
+    {
+      "id": 28,
+      "nome": "Validação de informações",
+      "area": "Manutenção",
+      "gestor": "Felipe Bastos Pereira",
+      "nota": 3.0,
+      "quando": "06/jan/27",
+      "termino": "20/jan/27",
+      "pasta": ""
+    },
+    {
+      "id": 29,
+      "nome": "Processo de prévia financeiro (1 e 3)",
+      "area": "ADP",
+      "gestor": "Silmara Souza",
+      "nota": 2.9,
+      "quando": "03/fev/27",
+      "termino": "17/fev/27",
+      "pasta": ""
+    },
+    {
+      "id": 30,
+      "nome": "Processo de pagamento de frota (2 e 4)",
+      "area": "Gestão de Serviços",
+      "gestor": "Antonio Teixeira",
+      "nota": 2.7,
+      "quando": "17/fev/27",
+      "termino": "03/mar/27",
+      "pasta": ""
+    },
+    {
+      "id": 31,
+      "nome": "Bloqueio de atividades multiplas",
+      "area": "Manutenção",
+      "gestor": "Felipe Bastos Pereira",
+      "nota": 2.3,
+      "quando": "03/mar/27",
+      "termino": "17/mar/27",
+      "pasta": ""
+    },
+    {
+      "id": 32,
+      "nome": "Processo custo de servir (1)",
+      "area": "ADP",
+      "gestor": "Silmara Souza",
+      "nota": 2.2,
+      "quando": "17/mar/27",
+      "termino": "31/mar/27",
+      "pasta": ""
+    },
+    {
+      "id": 33,
+      "nome": "Investigação de acidentes",
+      "area": "Segurança Ocupacional",
+      "gestor": "Michael Lopes",
+      "nota": 2.2,
+      "quando": "31/mar/27",
+      "termino": "14/abr/27",
+      "pasta": ""
+    },
+    {
+      "id": 34,
+      "nome": "Roteirização de visita técnica para as lojas",
+      "area": "Segurança Ocupacional",
+      "gestor": "Michael Lopes",
+      "nota": 2.2,
+      "quando": "14/abr/27",
+      "termino": "28/abr/27",
+      "pasta": ""
+    },
+    {
+      "id": 35,
+      "nome": "BLOQ. C (Notas Consignadas)",
+      "area": "Contas à Pagar",
+      "gestor": "Jefferson Marques",
+      "nota": 2.1,
+      "quando": "28/abr/27",
+      "termino": "12/mai/27",
+      "pasta": ""
+    },
+    {
+      "id": 36,
+      "nome": "Processo de comparação pagamentos de BCO x Folha (1,2,3 e 4)",
+      "area": "ADP",
+      "gestor": "Marise Menezes",
+      "nota": 1.7,
+      "quando": "12/mai/27",
+      "termino": "26/mai/27",
+      "pasta": ""
+    },
+    {
+      "id": 37,
+      "nome": "Pendencia Zero (Conta Fornecedor Sap)",
+      "area": "Contas à Pagar",
+      "gestor": "Jefferson Marques",
+      "nota": 1.4,
+      "quando": "26/mai/27",
+      "termino": "09/jun/27",
+      "pasta": ""
+    },
+    {
+      "id": 38,
+      "nome": "Conferência de orçamentos x detalhes de lançamento (1,2,3 e 4)",
+      "area": "ADP",
+      "gestor": "Marise Menezes",
+      "nota": 1.0,
+      "quando": "09/jun/27",
+      "termino": "23/jun/27",
+      "pasta": ""
+    }
+  ]
+}

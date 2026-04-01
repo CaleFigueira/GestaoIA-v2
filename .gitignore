@@ -1,0 +1,10 @@
+node_modules/
+data/projects.json
+*.backup.json
+
+# Claude Code — ignorar tooling generico, manter config do projeto
+.claude/skills/          # skills sao tooling generico (nao especificas do projeto)
+.claude/settings.json    # preferencias locais do usuario
+.claude/settings.local.json
+.claude/plans/           # planos temporarios de sessao
+# MANTER no git: .claude/rules/ (regras do projeto) e .claude/agents/ (agents do projeto)
